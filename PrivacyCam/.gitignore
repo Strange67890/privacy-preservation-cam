@@ -1,0 +1,15 @@
+# Ignore Visual Studio temporary files
+.vs/
+out/
+x64/
+Debug/
+Release/
+*.user
+*.exe
+*.pdb
+*.idb
+*.obj
+*.log
+
+# Ignore the heavy OpenCV folder (Users must install it themselves)
+opencv/
