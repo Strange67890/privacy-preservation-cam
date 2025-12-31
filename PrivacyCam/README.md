@@ -19,7 +19,7 @@ Since this project uses C++, you need to link OpenCV manually.
 
 1. **Clone the repository**
    ```bash
-   git clone [https://github.com/YOUR-USERNAME/privacy-preservation-cam.git](https://github.com/YOUR-USERNAME/privacy-preservation-cam.git)
+   git clone [https://github.com/Strange67890/privacy-preservation-cam.git](https://github.com/Strange67890/privacy-preservation-cam.git)
 
 2.Prerequisites
 
